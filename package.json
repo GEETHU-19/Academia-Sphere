@@ -1,0 +1,14 @@
+{
+  "name": "academia-sphere-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:backend": "npm --prefix \"student-hod-system/backend\" run dev",
+    "dev:frontend": "npm --prefix \"student-hod-system/frontend\" start",
+    "dev": "npm run dev:backend",
+    "dev:all": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
